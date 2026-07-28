@@ -166,9 +166,7 @@ If you have any feedback, please reach out at janadips20@gmail.com
 
 
 
-### 🚀 About Me
-#### Hi, I'm Dipsikha! 👋
-I am an AI Enthusiast and  Data science & ML practitioner
+
 
 
 [1]: https://github.com/Pradnya1208
